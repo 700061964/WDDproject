@@ -126,7 +126,7 @@ a:active{
     z-index: 20;
 }
 input[type="text"], input[type="email"], input[type="tel"], input[type="password"], select{
-    width:80%;
+    width:95%;
     padding: 10px;
     border: 1px solid #aaa;
     border-radius: 6px;
