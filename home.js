@@ -9,10 +9,7 @@ let current = 0;
 const slideImg = document.querySelector("#slide-img");
 const nextBtn = document.querySelector("#next");
 const prevBtn = document.querySelector("#prev");
-<<<<<<< HEAD
-=======
 const slidecaption = document.querySelector("#slide-caption");
->>>>>>> dbf7f52 (fixed Github)
 
 function showSlide() {
     slideImg.src = images[current];
