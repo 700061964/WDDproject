@@ -4,6 +4,10 @@
     --white: #f4f3ed;
     --yellow: #d9a441;
 }
+html{
+    max-width: 100%;
+    overflow-x:hidden;
+}
 body{
     background-color: var(--white);
 }
@@ -83,6 +87,7 @@ a{
     margin-top: -8px;
     margin-left: -8px;
     margin-right: -8px;
+    font-family: sans-serif;
 }
 #title{
     font-style:bold;
@@ -98,7 +103,7 @@ a{
 }
 .navbar a{
     display: block;
-    padding: 14px 23px;
+    padding: 18px 23px;
 }
 .navbar a:hover{
     background-color: var(--lgreen);
@@ -192,4 +197,11 @@ input[type="checkbox"]{
     height: 260px; 
     object-fit: contain; 
     border-radius: 8px; 
+}
+#icon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
 }
