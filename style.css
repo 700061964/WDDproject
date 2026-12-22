@@ -66,19 +66,12 @@ th{
 }
 a{
     color: var(--yellow);
-    background-color: var(--green);
-    width: fit-content;
+    /*background-color: var(--green);*/
     margin-top: -8px;
     margin-left: -8px;
     margin-right: -8px;
     padding: 25px;
     text-decoration: none;
-}
-a:hover{
-    background: var(--lgreen);
-}
-a:active{
-    background: var(--lgreen);
 }
 .titles{
     font-size: 23px;
@@ -101,19 +94,21 @@ a:active{
     list-style: none;
     margin: 0;
     padding: 0;
+    display: flex;
 }
 .navbar a{
     display: block;
+    padding: 14px 23px;
 }
-.dropdown-content a{
-    color: var(--yellow);
+.navbar a:hover{
+    background-color: var(--lgreen);
+    text-decoration: none;
 }
-.dropdown:hover .dropdown-content{
-    display: block;
+.active{
+    background-color: var(--lgreen);
 }
 .dropdown{
     position: relative;
-    margin: 40px;
 }
 .dropdown-content{
     display: none;
@@ -121,9 +116,18 @@ a:active{
     left: 0;
     top: 100%;
     min-width: 160px;
-    background: var(--white);
+    background: #fff;
+    list-style: none;
+    margin: 0;
+    padding: 0;
     box-shadow: 0 8px 16px rgba(0, 0, 0, .25);
     z-index: 20;
+}
+.dropdown-content a{
+    color:var(--yellow);
+}   
+.dropdown:hover .dropdown-content{
+    display: block;
 }
 input[type="text"], input[type="email"], input[type="tel"], input[type="password"], select{
     width:95%;
@@ -173,17 +177,19 @@ input[type="checkbox"]{
     margin-right: 5px;
 }
 .slider-box {
-    max-width: 600px; 
+    max-width: 700px; 
     margin: 0 auto; 
     text-align: center; 
     background: #fff; 
     border: 1px solid #ddd; 
     border-radius: 10px; 
-    padding: 12px; 
+    padding: 12px;
+    position:relative;
+    bottom: -100px; 
 }
 #slide-img { 
     width: 100%; 
     height: 260px; 
-    object-fit: cover; 
+    object-fit: contain; 
     border-radius: 8px; 
 }
