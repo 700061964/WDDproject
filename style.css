@@ -12,8 +12,8 @@ body{
     background-color: var(--white);
 }
 h1, h2, h3{
-    font-family:sans-serif;
-    font-weight:bold;
+    font-family: 'Poppins', sans-serif;
+    font-weight:700;
     font-size:30 px;
     padding:5px;
 }
@@ -104,6 +104,7 @@ a{
 .navbar a{
     display: block;
     padding: 18px 23px;
+    font-weight: 600;
 }
 .navbar a:hover{
     background-color: var(--lgreen);
@@ -176,26 +177,30 @@ button, input[type="submit"]{
     border: 0;
     border-radius: 6px;
     background-color: var(--yellow);
+    font-family:sans-serif;
+    font-weight: 600;
+    color: var(--green);
 }
 input[type="checkbox"]{
     margin-left: 10px;
     margin-right: 5px;
 }
 .slider-box {
+    color: var(--green);
     max-width: 700px; 
     margin: 0 auto; 
     text-align: center; 
-    background: #fff; 
+    background: var(--lgreen); 
     border: 1px solid #ddd; 
     border-radius: 10px; 
     padding: 12px;
     position:relative;
-    bottom: -100px; 
+    bottom: 30px; 
 }
 #slide-img { 
     width: 100%; 
-    height: 260px; 
-    object-fit: contain; 
+    height: 300px; 
+    object-fit:cover; 
     border-radius: 8px; 
 }
 #icon{
@@ -204,4 +209,87 @@ input[type="checkbox"]{
     gap: 10px;
     font-weight: bold;
     font-size: 1.2rem;
+}
+#about0 h1{
+    color: var(--yellow);
+    padding: 20px;
+    margin: 10px;
+}
+#about0 h4{
+    font-family: sans-serif;
+    text-align: center;
+}
+#about0 p{
+
+}
+#about0 img{
+    height: 240px;
+    width: 150px;
+    float: left;
+    padding: 30px;
+    object-fit: fill;
+}
+.about1{
+    background-color: var(--lgreen);
+    width: 50%;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 15px;
+    height: 300px;
+    font-display: flex;
+}
+.about2{
+    background-color: var(--lgreen);
+    width: 50%;
+    border-radius:  15px;
+    padding: 10px;
+    margin: 15px;
+    /*position: relative;
+    right: -515px;
+    top: -254px;*/
+    height: 300px;
+}
+.about3{
+    background-color: var(--lgreen);
+    width: 50%;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 15px;
+    height: 300px;
+    /*position: relative;
+    right: -1025px;
+    top: -507px;*/
+    
+}
+.about4{
+    background-color: var(--lgreen);
+    width: 50%;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 15px;
+    height: 300px;
+    /*position: relative;
+    top: -470px;*/
+}
+.about5{
+    background-color: var(--lgreen);
+    width: 50%;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 15px;
+    height: 300px;  
+    /*position: relative;
+    top: -725px;
+    right: -513px;*/
+}
+.about6{
+    background-color: var(--lgreen);
+    width: 50%;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 15px;
+    height: 300px;
+    /*position: relative;
+    top: -980px;
+    right: -1025px;*/
 }
