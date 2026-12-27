@@ -68,21 +68,11 @@ th{
     top:20px;
     margin-left: 50px;
 }
-a{
-    color: var(--yellow);
-    /*background-color: var(--green);*/
-    margin-top: -8px;
-    margin-left: -8px;
-    margin-right: -8px;
-    padding: 25px;
-    text-decoration: none;
-}
 .titles{
     font-size: 23px;
     text-align: left;
     color: var(--yellow);
     background-color: var(--green);
-    /*width: fit-content; */
     padding: 25px;
     margin-top: -8px;
     margin-left: -8px;
@@ -95,19 +85,29 @@ a{
 .contact{
     background-color: white;
 }
+header{
+    background-color: var(--green);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
 .navbar{
     list-style: none;
     margin: 0;
     padding: 0;
     display: flex;
+    background-color: var(--green);
 }
 .navbar a{
     display: block;
     padding: 18px 23px;
     font-weight: 600;
+    color: var(--yellow);
+    text-decoration: none;
 }
 .navbar a:hover{
-    background-color: var(--lgreen);
+    background-color: var(--white);
     text-decoration: none;
 }
 .active{
@@ -219,9 +219,6 @@ input[type="checkbox"]{
     font-family: sans-serif;
     text-align: center;
 }
-#about0 p{
-
-}
 #about0 img{
     height: 240px;
     width: 150px;
@@ -244,9 +241,6 @@ input[type="checkbox"]{
     border-radius:  15px;
     padding: 10px;
     margin: 15px;
-    /*position: relative;
-    right: -515px;
-    top: -254px;*/
     height: 300px;
 }
 .about3{
@@ -256,10 +250,6 @@ input[type="checkbox"]{
     padding: 10px;
     margin: 15px;
     height: 300px;
-    /*position: relative;
-    right: -1025px;
-    top: -507px;*/
-    
 }
 .about4{
     background-color: var(--lgreen);
@@ -268,8 +258,6 @@ input[type="checkbox"]{
     padding: 10px;
     margin: 15px;
     height: 300px;
-    /*position: relative;
-    top: -470px;*/
 }
 .about5{
     background-color: var(--lgreen);
@@ -277,10 +265,7 @@ input[type="checkbox"]{
     border-radius: 15px;
     padding: 10px;
     margin: 15px;
-    height: 300px;  
-    /*position: relative;
-    top: -725px;
-    right: -513px;*/
+    height: 300px;
 }
 .about6{
     background-color: var(--lgreen);
@@ -289,7 +274,32 @@ input[type="checkbox"]{
     padding: 10px;
     margin: 15px;
     height: 300px;
-    /*position: relative;
-    top: -980px;
-    right: -1025px;*/
+}
+
+.menu-toggle{
+    display: none;
+}
+@media(max-width: 700px){
+    .navbar{
+        flex-direction: column;
+        width: 100%;
+    }
+    header{
+        background-color: var(--green);
+        display: flex;
+    }
+    .menu-toggle{
+        display: inline-block;
+        background: var(--yellow);
+        color: var(--green);
+        font-weight: 600;
+        max-width: 420px;
+    }
+    #main-nav{
+        display: none;
+        width: 100%;
+    }
+    #main-nav.open{
+        display: block;
+    }
 }
