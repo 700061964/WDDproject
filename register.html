@@ -7,6 +7,7 @@
         <link rel="stylesheet" href="style.css">
         <link rel="icon" type="image/jpg" href="images/round-icons-gTmDLDoHGlM-unsplash.jpg">
         <script src="js/main.js" defer></script>
+        <script src="js/register.js" defer></script>
     </head>
     <body>
         <header class="titles">   
@@ -34,32 +35,31 @@
             </nav>
         </header>
         <h1>Sign up for Membership</h1>
-        <div class="register">
-        <article class="register">
-        <form id="register-form">
+        <div id="form-message" aria-live="polite"></div>
+        <form id="register-form" action="#" method="post" novalidate>
             <fieldset>
             <div class="field">
-            <label fname>First Name:</label><br>
-            <input type="text" id="fname" name="fname" required placeholder="e.g Charlie"><br>
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="fname" placeholder="e.g Charlie" required><br>
             </div>
             <div class="field">
-            <label lname>Last Name:</label><br>
-            <input type="text" id="lname" name="lname" required placeholder="e.g Kirk"><br>
+            <label for="lname">Last Name:</label><br>
+            <input type="text" id="lname" name="lname" placeholder="e.g Kirk" required><br>
             </div>
             <div class="field">
-            <label pemail>Email:</label><br>
-            <input type="email" id="pemail" name="pemail" required><br>
+            <label for="pemail">Email:</label><br>
+            <input type="email" id="pemail" name="pemail" placeholder=" e.g example@gmail.com" required><br>
             </div>
             <div class="field">
             <label pnumber>Phone No.</label><br>
             <input type="tel" id="pnumber" name="pnumber"><br>
             </div>
             <div class="field">
-            <label fpassword>Password:</label><br>
+            <label for="fpassword">Password:</label><br>
             <input type="password" id="fpassword" name="fpassword" required><br>
             </div>
             <div class="field">
-            <label cpassword>Confirm Password:</label><br>
+            <label form="cpassword">Confirm Password:</label><br>
             <input type="password" id="cpassword" name="cpassword" required><br>
             </div>
             <div class="field">
@@ -95,7 +95,7 @@
                 </option>
             </select><br><br>
             </div>
-            <input type="submit" value="Register Now"><br>
+            <button type="submit">Register<br>
             </fieldset>
         </form>
         </article>
