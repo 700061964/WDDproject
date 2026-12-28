@@ -259,7 +259,8 @@ input[type="checkbox"]{
     object-fit: fill;
 }
 .about1{
-    background-color: var(--lgreen);
+    color: var(--green);
+    background: linear-gradient(135deg, var(--yellow), var(--lgreen));
     width: 90%;
     border-radius: 15px;
     padding: 10px;
@@ -267,7 +268,8 @@ input[type="checkbox"]{
     height: 300px;
 }
 .about2{
-    background-color: var(--lgreen);
+    color: var(--green);
+    background: linear-gradient(135deg, var(--lgreen), var(--yellow));
     width: 90%;
     border-radius:  15px;
     padding: 10px;
@@ -275,7 +277,8 @@ input[type="checkbox"]{
     height: 300px;
 }
 .about3{
-    background-color: var(--lgreen);
+    color: var(--green);
+    background: linear-gradient(135deg, var(--yellow), var(--lgreen));
     width: 90%;
     border-radius: 15px;
     padding: 10px;
@@ -283,7 +286,8 @@ input[type="checkbox"]{
     height: 300px;
 }
 .about4{
-    background-color: var(--lgreen);
+    color: var(--green);
+    background: linear-gradient(135deg, var(--lgreen), var(--yellow));
     width: 90%;
     border-radius: 15px;
     padding: 10px;
@@ -291,7 +295,8 @@ input[type="checkbox"]{
     height: 300px;
 }
 .about5{
-    background-color: var(--lgreen);
+    color: var(--green);
+    background: linear-gradient(135deg, var(--yellow), var(--lgreen));
     width: 90%;
     border-radius: 15px;
     padding: 10px;
@@ -299,14 +304,14 @@ input[type="checkbox"]{
     height: 300px;
 }
 .about6{
-    background-color: var(--lgreen);
+    color: var(--green);
+    background: linear-gradient(135deg, var(--lgreen), var(--yellow));
     width: 90%;
     border-radius: 15px;
     padding: 10px;
     margin: 15px;
     height: 300px;
 }
-
 .menu-toggle{
     display: none;
 }
