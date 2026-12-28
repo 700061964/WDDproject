@@ -78,9 +78,6 @@ th{
     padding: 10px 22px;
     border-radius: 24px;
     font-weight: bold;
-    /*position:relative;
-    left: -425px;
-    top: -50px;*/
 }
 #homeborder a:hover{
     background-color: var(--lgreen);
@@ -366,12 +363,14 @@ footer{
     color: #fff;
     margin-top: 150px;
     width:100%;
-    /*margin-bottom: -8px;
-    margin-left: -8px*/
+    display:block;
 }
 footer a{
     color: var(--yellow);
 }
 #bottom{
     text-align: center;
+}
+#space{
+    margin-bottom: 105px;
 }
