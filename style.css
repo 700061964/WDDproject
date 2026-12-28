@@ -10,6 +10,7 @@ html{
 }
 body{
     background-color: var(--white);
+    margin: 0;
 }
 h1, h2, h3{
     font-family: 'Poppins', sans-serif;
@@ -45,16 +46,17 @@ th{
 .hometitle{
     color: var(--yellow);
     font-size: 24px;
-    padding: 25px;
+    padding: 3px 5px;
 }
 .hometitle h2{
-    color: var(--green);
+    color: var(--white);
     font-size: 47px;
-    padding: 1px;
+    padding: 1px 5px;
 }
 #homeborder {
-    max-width: 1200px; 
-    margin: 0 auto;  
+    max-width: 1100px; 
+    margin-left: 15%; 
+    margin-top: 40px; 
     background: var(--green); 
     border: 1px solid #ddd; 
     border-radius: 10px; 
