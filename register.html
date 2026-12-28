@@ -38,6 +38,7 @@
         <div id="form-message" aria-live="polite"></div>
         <form id="register-form" action="#" method="post" novalidate>
             <fieldset>
+                <legend>1. Personal Information</legend>
             <div class="field">
             <label for="fname">First Name:</label><br>
             <input type="text" id="fname" name="fname" placeholder="e.g Charlie" required><br>
@@ -72,6 +73,13 @@
             </label>    
             </div>
             <div class="field">
+             <label for="address">Home Address:</label><br>
+             <textarea id="address" name="address" rows="4" placeholder="Enter your home address" required></textarea>
+            </div>
+            </fieldset>
+        <fieldset>
+            <legend>2.Account Information</legend>
+            <div class="field">
             <label for="fpassword">Password:</label><br>
             <input type="password" id="fpassword" name="fpassword" required><br>
             </div>
@@ -79,14 +87,9 @@
             <label form="cpassword">Confirm Password:</label><br>
             <input type="password" id="cpassword" name="cpassword" required><br>
             </div>
-            <div class="field">
-             <label for="address">Home Address:</label><br>
-             <textarea id="address" name="address" rows="4" placeholder="Enter your home address" required></textarea>
-            </div>
-            <div class="field">
-            <label pheard>How did you find out about us?</label><br>
-            <input type="text" id="pheard" name="pheard"><br>
-            </div>
+        </fieldset>
+        <fieldset>
+            <legend>3.Membership Information</legend>
             <div class="field">
             <label fprogram>Choose the program your signing up for</label><br>
             <select>
@@ -117,6 +120,13 @@
             </select><br><br>
             </div>
             <div class="field">
+            <label for="membership">Membership Type:</label><br>
+            <select id="membership" name="membership" required>
+                <option value="">Select MemberShip</option>
+                <option value="monthly">Monthly</option>
+            </select>
+            </div>
+            <div class="field">
             <label>Experience Level: </label>
             <label class="choice">
                 <input type="radio" name="exprience" value="Beginner">
@@ -131,8 +141,12 @@
                 Advanced
             </label>
             </div>
+        </fieldset>
+        <div class="field">
+            <label pheard>How did you find out about us?</label><br>
+            <input type="text" id="pheard" name="pheard"><br>
+            </div>
             <button type="submit">Register<br>
-            </fieldset>
         </form>
         </article>
         </div>
