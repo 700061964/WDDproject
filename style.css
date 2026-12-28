@@ -217,7 +217,7 @@ input[type="checkbox"]{
 }
 #about0 h4{
     font-family: sans-serif;
-    text-align: center;
+    text-align: left;
 }
 #about0 img{
     height: 240px;
@@ -228,16 +228,15 @@ input[type="checkbox"]{
 }
 .about1{
     background-color: var(--lgreen);
-    width: 50%;
+    width: 90%;
     border-radius: 15px;
     padding: 10px;
     margin: 15px;
     height: 300px;
-    font-display: flex;
 }
 .about2{
     background-color: var(--lgreen);
-    width: 50%;
+    width: 90%;
     border-radius:  15px;
     padding: 10px;
     margin: 15px;
@@ -245,7 +244,7 @@ input[type="checkbox"]{
 }
 .about3{
     background-color: var(--lgreen);
-    width: 50%;
+    width: 90%;
     border-radius: 15px;
     padding: 10px;
     margin: 15px;
@@ -253,7 +252,7 @@ input[type="checkbox"]{
 }
 .about4{
     background-color: var(--lgreen);
-    width: 50%;
+    width: 90%;
     border-radius: 15px;
     padding: 10px;
     margin: 15px;
@@ -261,7 +260,7 @@ input[type="checkbox"]{
 }
 .about5{
     background-color: var(--lgreen);
-    width: 50%;
+    width: 90%;
     border-radius: 15px;
     padding: 10px;
     margin: 15px;
@@ -269,7 +268,7 @@ input[type="checkbox"]{
 }
 .about6{
     background-color: var(--lgreen);
-    width: 50%;
+    width: 90%;
     border-radius: 15px;
     padding: 10px;
     margin: 15px;
@@ -302,4 +301,21 @@ input[type="checkbox"]{
     #main-nav.open{
         display: block;
     }
+}
+.cards{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#form-message:empty{
+    display:none;
+}
+.error{
+    background: #fde7e2;
+    border-left: 5px solid red;
+    color: #7a2412;
+    padding: 10px 14px;
+    margin: 12px 0;
+    white-space: pre-line;
+    max-width: 640px;
 }
