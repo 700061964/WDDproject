@@ -302,11 +302,6 @@ input[type="checkbox"]{
         display: block;
     }
 }
-.cards{
-    display:flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
 #form-message:empty{
     display:none;
 }
