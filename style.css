@@ -41,7 +41,7 @@ tr:nth-child(odd){
     background-color: var(--lgreen);
 }
 tr:nth-child(even){
-    background-color: var(--white);
+    background-color: white;
 }
 .hometitle{
     color: var(--yellow);
@@ -52,6 +52,10 @@ tr:nth-child(even){
     color: var(--white);
     font-size: 47px;
     padding: 1px 5px;
+}
+.hometitle p{
+    color: var(--green);
+    padding: 3px 5px;
 }
 #homeborder {
     max-width: 1100px; 
@@ -102,9 +106,6 @@ tr:nth-child(even){
 }
 #title{
     font-style:bold;
-}
-.contact{
-    background-color: white;
 }
 header{
     background-color: var(--green);
@@ -179,6 +180,7 @@ legend{
     font-weight: bold; 
     color: var(--yellow);
     padding: 0 8px;
+    font-family: sans-serif;
 }
 .field {
     margin-bottom: 16px;
@@ -239,11 +241,6 @@ input[type="checkbox"]{
     gap: 10px;
     font-weight: bold;
     font-size: 1.2rem;
-}
-#about0 h1{
-    color: var(--yellow);
-    padding: 20px;
-    margin: 10px;
 }
 #about0 h4{
     font-family: sans-serif;
@@ -383,9 +380,16 @@ button:focus, a:focus, input:focus, select:focus, textarea:focus{
     outline: 3px solid var(--yellow);
     outline-offset: 2px;
 }
-.registertitle{
-    color: var(--yellow);
-}
 label{
     font-family: sans-serif;
+}
+#contact a{
+    background-color: var(--green);
+    padding: 20px 10px;
+    color: var(--yellow);
+    text-decoration: none;
+    font-family: sans-serif;
+}
+#contact iframe{
+    margin-bottom: 20px;
 }
