@@ -168,6 +168,7 @@ input[type="radio"], select, textarea{
 }
 form{
     max-width:640px;
+    margin-left: 20px;
 }
 fieldset{
     border: 1px solid #ccc;
